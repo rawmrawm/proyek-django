@@ -1,1 +1,45 @@
+<<<<<<< HEAD
 https://gist.github.com/arifsetwn/8ddd7a6bd97ebc3c75c75c8d38d73d3e
+=======
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+myenv/
+venv/
+ENV/
+env/
+.venv
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+/media
+/staticfiles
+/static
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Django migrations (optional - uncomment if you want to ignore)
+# */migrations/*.py
+# !*/migrations/__init__.py
+>>>>>>> 7873a5e270bda8067efbc98a55cf0e5b1e6ab3e9
